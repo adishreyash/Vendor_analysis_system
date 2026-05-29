@@ -1,0 +1,20 @@
+2026-05-29 19:13:24,822 - INFO - Ingesting begin_inventory.csv in db.
+2026-05-29 19:13:24,889 - ERROR - Error ingesting begin_inventory.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:25,143 - INFO - Ingesting end_inventory.csv in db.
+2026-05-29 19:13:25,163 - ERROR - Error ingesting end_inventory.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:30,121 - INFO - Ingesting purchases.csv in db.
+2026-05-29 19:13:30,145 - ERROR - Error ingesting purchases.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:30,183 - INFO - Ingesting purchase_prices.csv in db.
+2026-05-29 19:13:30,196 - ERROR - Error ingesting purchase_prices.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:46,713 - INFO - Ingesting sales.csv in db.
+2026-05-29 19:13:46,741 - ERROR - Error ingesting sales.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:46,769 - INFO - Ingesting vendor_invoice.csv in db.
+2026-05-29 19:13:46,785 - ERROR - Error ingesting vendor_invoice.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-29 19:13:46,785 - INFO - vendor_invoice.csv Ingestion Complete
+2026-05-29 19:13:46,785 - INFO - Total time taken for ingestion: 0.37043196757634483 minutes

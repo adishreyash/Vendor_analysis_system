@@ -1,0 +1,9 @@
+2026-03-27 14:55:42,641 - INFO - Ingesting begin_inventory.csv in db.
+2026-03-27 14:55:49,296 - INFO - Ingesting end_inventory.csv in db.
+2026-03-27 14:56:00,634 - INFO - Ingesting purchases.csv in db.
+2026-03-27 14:57:55,318 - INFO - Ingesting purchase_prices.csv in db.
+2026-03-27 14:58:10,895 - INFO - Ingesting sales.csv in db.
+2026-03-27 15:14:17,912 - INFO - Ingesting vendor_invoice.csv in db.
+2026-03-27 15:14:18,326 - INFO - vendor_invoice.csv Ingestion Complete
+2026-03-27 15:14:18,327 - INFO - Total time taken for ingestion: 18.599618180592856 minutes
+
