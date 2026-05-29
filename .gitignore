@@ -35,4 +35,6 @@ tempCodeRunnerFile.py
 .env
 data/*.csv
 
+output.csv
 project.ipynb
+logs/*.logs
