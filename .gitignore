@@ -38,3 +38,5 @@ data/*.csv
 output.csv
 project.ipynb
 logs/*.logs
+
+inventory_db
